@@ -1,0 +1,59 @@
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    text-align: center;
+
+    background: #f2f2f2;
+
+}
+
+.contenedor{
+
+    width: 350px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+}
+
+input{
+
+    width: 200px;
+
+    padding: 10px;
+
+}
+
+button{
+
+    padding: 10px;
+
+    cursor: pointer;
+
+}
+
+.tarea{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 10px;
+
+}
+
+.completada{
+
+    text-decoration: line-through;
+
+    color: gray;
+
+}

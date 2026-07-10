@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 2</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Convertidor de Temperatura</h1>
+
+    <div class="contenedor">
+
+        <label>Temperatura</label><br>
+        <input type="number" id="valor">
+
+        <br><br>
+
+        <label>Unidad de origen</label><br>
+
+        <select id="origen">
+            <option value="">Selecciona</option>
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+            <option value="K">Kelvin</option>
+        </select>
+
+        <br><br>
+
+        <label>Unidad de destino</label><br>
+
+        <select id="destino">
+            <option value="">Selecciona</option>
+            <option value="C">Celsius</option>
+            <option value="F">Fahrenheit</option>
+            <option value="K">Kelvin</option>
+        </select>
+
+        <br><br>
+
+        <button id="convertir" disabled>Convertir</button>
+
+        <br><br>
+
+        <h3 id="resultado"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
